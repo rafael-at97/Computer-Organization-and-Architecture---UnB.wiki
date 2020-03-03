@@ -13,9 +13,3 @@ Listagem em tópicos do que deve ser feito:
 5. Tomar como entrada de outro programa o nome de um arquivo comprimido (.lzw);
 6. Tomar como segunda entrada o arquivo que contém o dicionário;
 7. Descodificar o arquivo comprimido e escrevê-lo em um arquivo texto de saída;
-
-Aqui são listadas as ideias para a solução de cada tópico:
-
-# **1.**:
-
-* Para receber um arquivo da linha de comando é utilizado um syscall de valor ...
