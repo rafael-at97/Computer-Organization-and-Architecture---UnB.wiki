@@ -1,15 +1,16 @@
-Página onde serão documentados os desafios encontrados e soluções propostas ao longo do desenvolvimento do projeto.
+# Requirements for the compressor in Assembly MIPS:
 
-Listagem em tópicos do que deve ser feito:
+1. Have as input the name of a text file (.txt);
+2. Compress data from the input file using the method LZ78, for that it will be needed:
+        1. Create a dictionary for the sequences of characteres seen along the text; 
+        2. Use a buffer where will be concatenated the read characteres; 
+	3. Compare the buffer strings with the ones in the dictionary;
+	4. Substitute the strings in the input for the ones created in the dictionary that represent said sequence;
+3. Output the created dictionary in a separate file;
+4. Output the result file in a compressed file (.lzw).
 
-1. Tomar como entrada do programa o nome de um arquivo texto (.txt);
-2. Comprimir os dados desse arquivo utilizando o método LZ78, para isto será necessário:
-	1. Criação de um dicionário para as sequências de caracteres observadas ao longo do texto;
-	2. Utilizar um buffer onde serão concatenados os caracteres de leitura do arquivo de entrada;
-	3. Comparar as strings do buffer com as do dicionário;
-	4. Escrita das strings que representam as sequencias do arquivo de entrada;
-3. Escrever o dicionário em um arquivo de saída;
-4. Escrever o texto comprimido em outro arquivo de saída;
-5. Tomar como entrada de outro programa o nome de um arquivo comprimido (.lzw);
-6. Tomar como segunda entrada o arquivo que contém o dicionário;
-7. Descodificar o arquivo comprimido e escrevê-lo em um arquivo texto de saída;
+# Requirementes for the decompressor in Assembly MIPS:
+ 
+1. Have as input the name of a compressed file (.lzw);
+2. Read the name of the dictionary file from the user, constituting another input;
+3. Decompress the file using the dictionary and output the result in a uncompressed text file.
